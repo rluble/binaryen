@@ -199,6 +199,10 @@ void PassRegistry::registerPasses() {
   registerPass(
     "global-refining", "refine the types of globals", createGlobalRefiningPass);
   registerPass(
+    "global-struct-ref-eq",
+    "promotes ref.eq of global struct fields to compare the outer struct",
+    createGlobalStructRefEqPass);
+  registerPass(
     "gsi", "globally optimize struct values", createGlobalStructInferencePass);
   registerPass(
     "gsi-desc-cast",

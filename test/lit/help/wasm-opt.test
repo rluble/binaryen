@@ -231,6 +231,10 @@
 ;; CHECK-EMPTY:
 ;; CHECK-NEXT:   --global-refining                             refine the types of globals
 ;; CHECK-EMPTY:
+;; CHECK-NEXT:   --global-struct-ref-eq                        promotes ref.eq of global struct
+;; CHECK-NEXT:                                                 fields to compare the outer 
+;; CHECK-NEXT:                                                 struct
+;; CHECK-EMPTY:
 ;; CHECK-NEXT:   --gsi                                         globally optimize struct values
 ;; CHECK-EMPTY:
 ;; CHECK-NEXT:   --gsi-desc-cast                               globally optimize struct values,

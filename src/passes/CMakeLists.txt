@@ -47,6 +47,7 @@ set(passes_SOURCES
   GlobalEffects.cpp
   GlobalRefining.cpp
   GlobalStructInference.cpp
+  GlobalStructRefEq.cpp
   GlobalTypeOptimization.cpp
   GUFA.cpp
   Outlining.cpp

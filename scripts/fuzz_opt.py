@@ -2759,6 +2759,7 @@ opt_choices = [
     # optimize
     ("--generate-global-effects",),
     ("--global-refining",),
+    ("--global-struct-ref-eq",),
     ("--gsi",),
     ("--gto",),
     ("--gufa",),

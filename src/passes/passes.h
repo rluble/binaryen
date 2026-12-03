@@ -64,6 +64,7 @@ Pass* createGenerateGlobalEffectsPass();
 Pass* createGlobalRefiningPass();
 Pass* createGlobalStructInferencePass();
 Pass* createGlobalStructInferenceDescCastPass();
+Pass* createGlobalStructRefEqPass();
 Pass* createGlobalTypeOptimizationPass();
 Pass* createGUFAPass();
 Pass* createGUFACastAllPass();
